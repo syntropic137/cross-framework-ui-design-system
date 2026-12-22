@@ -23,6 +23,6 @@
     "svelte": "^5",
     "svelte-check": "^4",
     "typescript": "^5.9.2",
-    "vite": "^6.4.5"
+    "vite": "^6.4.6"
   }
 }
